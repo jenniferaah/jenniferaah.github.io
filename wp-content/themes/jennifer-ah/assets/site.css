@@ -1,0 +1,197 @@
+/* The same palette and typefaces as Jenny's original portfolio. */
+@font-face{font-family:"Bakso Sapi";src:url("fonts/bakso-sapi.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Cal Sans";src:url("fonts/cal-sans.ttf") format("truetype");font-weight:400;font-display:swap}
+:root{--j-ink:var(--wp--preset--color--ink,#282936);--j-yellow:var(--wp--preset--color--yellow,#e0e264);--j-pink:var(--wp--preset--color--pink,#f7cce7);--j-lavender:var(--wp--preset--color--lavender,#938bd0);--j-paper:var(--wp--preset--color--paper,#fff);--j-display:var(--wp--preset--font-family--display,"Bakso Sapi",cursive);--j-body:var(--wp--preset--font-family--body,"Cal Sans",sans-serif)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:3rem}
+body.jenny-site{margin:0;overflow-x:clip}
+body.jenny-site img{max-width:100%;height:auto}
+.jenny-site button,.jenny-site input,.jenny-site textarea,.jenny-site select{font:inherit}
+.jenny-site button,.jenny-site a{-webkit-tap-highlight-color:transparent}
+.jenny-site :focus-visible{outline:3px solid #6356ac;outline-offset:5px}
+.jenny-site .wp-site-blocks>*{margin-block-start:0}
+.jenny-site a{text-underline-offset:.2em}
+.jenny-site .wp-element-button:hover{background:var(--j-lavender);color:var(--j-ink);border-color:var(--j-lavender)}
+.jenny-site-header{position:relative;padding:88px 24px 40px;background:var(--j-paper)}
+.jenny-site-header .wp-block-site-title{margin:0 auto 76px}
+.jenny-site-header .wp-block-site-title a{color:var(--j-ink);text-decoration:none}
+.jenny-navigation{margin:0 auto!important}
+.jenny-navigation .wp-block-navigation__container{gap:clamp(20px,2.35vw,36px)}
+.jenny-navigation .wp-block-navigation-item__content{padding:4px 0;text-decoration:none;position:relative}
+.jenny-navigation .wp-block-navigation-item__content::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:3px;background:var(--j-lavender);transform:scaleX(0);transition:transform .2s}
+.jenny-navigation .current-menu-item>.wp-block-navigation-item__content::after,.jenny-navigation .wp-block-navigation-item__content:hover::after{transform:scaleX(1)}
+.jenny-navigation .wp-block-navigation__submenu-container{padding:14px 20px;min-width:235px;border:0!important;box-shadow:0 8px 24px #28293612;gap:8px!important}
+.jenny-navigation .wp-block-navigation__submenu-container .wp-block-navigation-item__content{font-size:1.05rem}
+.jenny-studio-shortcut{position:absolute;top:20px;right:24px;font-size:.85rem!important;display:flex;gap:7px;align-items:center;text-decoration:none!important}
+.jenny-studio-shortcut svg{width:17px;height:17px}
+.jenny-main{margin:0!important}
+.jenny-main>.wp-block-post-content{margin:0}
+.jenny-main>.wp-block-post-content>.alignfull{margin-block-start:0;margin-block-end:0}
+.jenny-site-footer{padding:74px 24px 32px;margin:0;background:var(--j-paper);text-align:center}
+.jenny-site-footer .wp-block-social-links{gap:26px;margin-top:0}
+.jenny-site-footer .wp-block-social-link{transition:transform .18s}
+.jenny-site-footer .wp-block-social-link:hover{transform:translateY(-4px)}
+.jenny-credits{font-size:.8rem;opacity:.76;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:34px}
+.jenny-motion-button{appearance:none;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:6px}
+.jenny-hero{position:relative;width:100%;overflow:hidden;background:#d88b8b;line-height:0;margin:0!important}
+.jenny-hero img{display:block;width:100%;height:clamp(380px,49vw,680px)!important;object-fit:cover;object-position:50% var(--hero-y,50%)}
+.jenny-tagline{padding:64px 22px;background:var(--j-yellow);margin:0!important;text-align:center}
+.jenny-tagline h1{font-size:clamp(1.8rem,3.6vw,3rem);letter-spacing:.025em;margin:0;text-transform:uppercase}
+.jenny-featured{padding:70px 0 58px;background:var(--j-lavender);position:relative}
+.jenny-featured-track{display:flex;gap:32px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#51477e66 transparent;padding:12px max(24px,calc((100vw - 960px)/2)) 26px;scroll-padding-inline:max(24px,calc((100vw - 960px)/2))}
+.jenny-featured-slide{flex:0 0 min(64vw,560px);scroll-snap-align:center;min-width:0}
+.jenny-featured-slide a{display:block}
+.jenny-featured-slide img{width:100%;height:480px!important;object-fit:contain;display:block}
+.jenny-featured-caption{display:block;text-align:center;padding:18px 4px 0;font-size:1.05rem}
+.jenny-carousel-controls{display:flex;align-items:center;justify-content:center;gap:22px;margin:24px 0}
+.jenny-arrow{width:46px;height:46px;border:1.5px solid var(--j-ink);border-radius:50%;background:transparent;color:var(--j-ink);cursor:pointer;font-size:1.6rem!important;line-height:1}
+.jenny-arrow:hover{background:var(--j-paper)}
+.jenny-arrow:disabled{opacity:.32;cursor:default}
+.jenny-carousel-count{min-width:42px;text-align:center;font-size:.95rem;font-variant-numeric:tabular-nums}
+.jenny-featured .jenny-button-row{text-align:center;margin-top:20px}
+.jenny-button{display:inline-block;padding:12px 30px;color:var(--j-paper)!important;background:var(--j-ink);text-decoration:none!important;border:2px solid var(--j-ink);transition:background .2s,color .2s}
+.jenny-button:hover{background:var(--j-paper);color:var(--j-ink)!important}
+.jenny-section-heading{padding:28px 24px 52px;text-align:center}
+.jenny-section-heading h1{margin:0 0 12px}
+.jenny-section-heading p{margin:0;font-size:1.1rem}
+.jenny-collections{max-width:1400px;margin:0 auto!important;padding:10px 40px 46px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:54px 38px}
+.jenny-collection-card{min-width:0;margin:0}
+.jenny-collection-card>a{display:block;text-decoration:none;color:var(--j-ink)}
+.jenny-collection-image{aspect-ratio:4/5;overflow:hidden;background:var(--wp--preset--color--cream,#f4eddf)}
+.jenny-collection-image img{display:block;width:100%;height:100%!important;object-fit:cover;transition:transform .45s cubic-bezier(.2,.6,.3,1)}
+.jenny-collection-card a:hover img{transform:scale(1.035)}
+.jenny-collection-card figcaption{font-family:var(--j-display);font-size:clamp(1.25rem,2vw,1.8rem);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 0 5px;line-height:1.2}
+.jenny-collection-card figcaption span:last-child{font-family:var(--j-body);font-size:1.5rem}
+.jenny-gallery-wrap{max-width:1200px;margin:0 auto!important;padding:0 32px 35px}
+.jenny-filters{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin:0 0 40px;padding:0}
+.jenny-filters button{background:var(--j-paper);border:1px solid #28293633;padding:8px 15px;border-radius:30px;cursor:pointer;color:var(--j-ink);font-size:.9rem}
+.jenny-filters button[aria-pressed=true],.jenny-filters button:hover{background:var(--j-yellow);border-color:var(--j-yellow)}
+.jenny-gallery{columns:2;column-gap:38px}
+.jenny-art-card{break-inside:avoid;display:inline-block;width:100%;margin:0 0 42px;vertical-align:top}
+.jenny-art-card[hidden]{display:none}
+.jenny-art-image{display:block;overflow:hidden;position:relative;background:var(--wp--preset--color--cream,#f4eddf)}
+.jenny-art-image img{display:block;width:100%;height:auto;transition:transform .4s}
+.jenny-art-image:hover img{transform:scale(1.025)}
+.jenny-art-image::after{content:"↗";position:absolute;bottom:16px;right:16px;width:36px;height:36px;display:grid;place-items:center;background:var(--j-paper);border-radius:50%;opacity:0;transform:translateY(4px);transition:.2s}
+.jenny-art-image:hover::after,.jenny-art-image:focus-visible::after{opacity:1;transform:none}
+.jenny-art-card figcaption{margin-top:13px;font-size:1.05rem;text-transform:uppercase;letter-spacing:.04em}
+.jenny-art-card figcaption a{text-decoration:none}
+.jenny-empty{text-align:center;padding:50px 24px;font-size:1.1rem}
+.jenny-collection-intro{text-align:center;padding:60px 24px;background:var(--j-yellow);margin:0 0 56px!important;position:relative;overflow:hidden}
+.jenny-collection-intro[data-color=pink]{background:var(--j-pink)}
+.jenny-collection-intro[data-color=lavender]{background:var(--j-lavender)}
+.jenny-collection-intro h1{font-family:var(--j-display);font-size:clamp(2.3rem,5vw,4.4rem);line-height:1.1;margin:12px auto;position:relative;z-index:1;max-width:850px}
+.jenny-collection-intro .jenny-back{display:inline-block;margin-bottom:18px;font-size:.95rem}
+.jenny-collection-intro .jenny-flower{position:absolute;width:115px;right:5%;bottom:-24px}
+.jenny-collection-intro .jenny-flower:nth-of-type(2){left:4%;right:auto;top:-27px;bottom:auto;width:100px}
+.jenny-collection-content{max-width:1120px;margin:0 auto;padding:0 32px 45px}
+.jenny-collection-content .jenny-gallery{columns:2}
+.jenny-collection-content .jenny-art-card:first-child:nth-last-child(3){display:block;column-span:all;width:100%;max-width:950px;margin:0 auto 40px}
+.jenny-more-collections{text-align:center;padding:42px 24px 10px;margin:0 auto}
+.jenny-more-collections h2{font-family:var(--j-display);font-size:1.7rem;margin:0 0 20px}
+.jenny-collection-links{display:flex;flex-wrap:wrap;gap:14px 24px;justify-content:center}
+.jenny-collection-links a{text-decoration:none;border-bottom:2px solid var(--j-pink)}
+.jenny-about{background:var(--j-yellow);padding:85px 40px!important}
+.jenny-about-columns{max-width:1280px!important;gap:70px!important;align-items:flex-start!important;margin-inline:auto!important}
+.jenny-about-copy h1{font-size:clamp(2rem,3.8vw,3.25rem);margin:0 0 28px}
+.jenny-about-copy p{font-size:clamp(1.05rem,1.55vw,1.3rem);line-height:1.55;margin:0 0 25px}
+.jenny-about-copy .wp-block-buttons{margin-top:30px}
+.jenny-portrait{position:relative;margin:10px 0 0;line-height:0}
+.jenny-portrait>img{width:100%;height:auto;display:block;aspect-ratio:4/5;object-fit:cover;object-position:50% 50%}
+.jenny-portrait .jenny-flower{position:absolute;width:132px;left:-26px;top:-45px;z-index:1;line-height:1}
+.jenny-portrait .jenny-flower--heart{width:104px;left:auto;right:-26px;top:68px}
+.jenny-portrait .jenny-flower--small{width:94px;left:auto;right:28px;top:auto;bottom:-37px}
+.jenny-flower{display:block;width:116px;aspect-ratio:1;margin-inline:auto;line-height:0;flex-shrink:0}
+.jenny-flower svg{display:block;width:100%;height:100%;overflow:visible}
+.jenny-flower__petals{transform-origin:100px 100px;animation:jenny-spin var(--flower-speed,18s) linear infinite}
+.jenny-flower--heart .jenny-flower__petals{animation-direction:reverse}
+@keyframes jenny-spin{to{transform:rotate(360deg)}}
+.is-motion-paused .jenny-flower__petals,[data-motion=off] .jenny-flower__petals{animation-play-state:paused}
+.jenny-contact-banner{padding:40px 24px 65px;background:var(--j-yellow);text-align:center;margin:0!important}
+.jenny-speech-bubble{display:inline-block;position:relative;background:var(--j-lavender);border-radius:22px;padding:28px 27px;margin:0 0 35px}
+.jenny-speech-bubble::after{content:"";position:absolute;left:19px;bottom:-23px;border:18px solid transparent;border-top-color:var(--j-lavender);border-left-color:var(--j-lavender);transform:skewY(-15deg)}
+.jenny-speech-bubble h1{font-family:var(--j-display);font-size:clamp(2.5rem,5vw,3.7rem);line-height:1.05;margin:0}
+.jenny-smiley{display:block;width:68px;height:68px;margin:0 auto;transform:translateX(-108px) rotate(-8deg)}
+.jenny-contact-form{max-width:800px;margin:0 auto!important;padding:60px 28px 20px}
+.jenny-form-intro{margin:0 0 32px;font-size:1.2rem}
+.jenny-field-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.jenny-field{display:block;margin-bottom:24px}
+.jenny-field span{display:block;margin-bottom:7px;font-size:1rem}
+.jenny-field input,.jenny-field textarea{display:block;width:100%;border:0;border-bottom:1.5px solid var(--j-ink);border-radius:0;background:#f8f6f9;color:var(--j-ink);padding:14px;min-height:50px}
+.jenny-field textarea{resize:vertical;min-height:170px}
+.jenny-form-submit{border:2px solid var(--j-ink);background:var(--j-ink);color:white;padding:12px 38px;cursor:pointer}
+.jenny-form-submit:hover{background:var(--j-lavender);color:var(--j-ink)}
+.jenny-form-note{font-size:.85rem;color:#555563;margin-top:20px}
+.jenny-form-status{padding:18px 22px;margin:0 0 26px;background:var(--j-yellow);border-left:4px solid var(--j-ink)}
+.jenny-form-status--error{background:#fce4e4}
+.jenny-honeypot{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.jenny-content-page{max-width:1200px;margin:0 auto!important;padding:40px 32px 55px}
+.jenny-content-page>.wp-block-post-content{margin-top:32px}
+.jenny-content-page h1{margin-top:20px;margin-bottom:38px}
+.jenny-back{font-size:1rem;text-decoration:none!important;display:block}
+.jenny-back::before{content:"← ";display:inline-block;margin-right:7px}
+.jenny-blog>.wp-block-heading{margin-bottom:60px}
+.jenny-blog .wp-block-post-template{gap:56px 40px}
+.jenny-blog .wp-block-post-template:has(>li:only-child){grid-template-columns:minmax(0,680px);justify-content:center}
+.jenny-blog .wp-block-post-featured-image{overflow:hidden}
+.jenny-blog .wp-block-post-featured-image img{object-position:50% 30%;transition:transform .35s}
+.jenny-blog .wp-block-post-featured-image a:hover img{transform:scale(1.025)}
+.jenny-blog .wp-block-post-title{font-size:2rem;margin:24px 0 16px;line-height:1.2}
+.jenny-blog .wp-block-post-excerpt p{margin-top:0}
+.jenny-article{max-width:850px}
+.jenny-article .wp-block-post-content p{font-size:1.2rem;line-height:1.75}
+.jenny-article .wp-block-image{margin-block:34px}
+.jenny-artwork-page .wp-block-post-featured-image img{max-height:85vh;width:100%;object-fit:contain}
+.jenny-not-found{text-align:center;padding-top:70px;padding-bottom:80px}
+.jenny-not-found .jenny-back{text-align:center}
+.jenny-lightbox{border:0;padding:0;background:var(--j-paper);color:var(--j-ink);max-width:min(96vw,1450px);max-height:96dvh;width:94vw;overflow:hidden}
+.jenny-lightbox::backdrop{background:#171722ed}
+.jenny-lightbox-inner{display:grid;grid-template-rows:1fr auto;height:90dvh;position:relative;padding:40px 65px 20px}
+.jenny-lightbox-image{display:block;max-width:100%;width:100%;height:100%!important;min-height:0;object-fit:contain}
+.jenny-lightbox-caption{text-align:center;padding:16px 0 0;font-size:1rem;margin:0}
+.jenny-lightbox-close{position:absolute;top:12px;right:16px;width:42px;height:42px;border:0;background:var(--j-paper);font-size:2rem!important;line-height:1;cursor:pointer;border-radius:50%}
+.jenny-lightbox-prev,.jenny-lightbox-next{position:absolute;top:45%;border:0;background:var(--j-paper);font-size:2rem!important;cursor:pointer;padding:12px;z-index:1}
+.jenny-lightbox-prev{left:8px}.jenny-lightbox-next{right:8px}
+.jenny-lightbox-open{overflow:hidden}
+.screen-reader-text,.jenny-sr-only{border:0;clip-path:inset(50%);height:1px;overflow:hidden;padding:0;position:absolute;white-space:nowrap;width:1px}
+.jenny-site [hidden]{display:none!important}
+.jenny-video{max-width:1050px;margin:40px auto!important;padding:0 28px}
+.jenny-video video{width:100%;height:auto;display:block;background:var(--j-yellow)}
+.jenny-video figcaption{text-align:center;font-size:.9rem;padding:12px}
+.editor-styles-wrapper .jenny-flower__petals{animation:none}
+.editor-styles-wrapper .jenny-hero img{max-height:500px}
+.editor-styles-wrapper .jenny-about{padding:45px 24px!important}
+.editor-styles-wrapper .jenny-gallery,.editor-styles-wrapper .jenny-collections{pointer-events:none}
+@media(min-width:1000px){.jenny-about-columns>.wp-block-column:first-child{position:sticky;top:60px}}
+@media(max-width:900px){
+ .jenny-site-header{padding:65px 24px 30px}.jenny-site-header .wp-block-site-title{margin-bottom:50px}
+ .jenny-collections{gap:35px 24px;padding:8px 25px 35px;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .jenny-about{padding:65px 30px!important}.jenny-about-columns{gap:50px!important}
+ .jenny-featured-slide img{height:390px!important}
+ .jenny-portrait .jenny-flower{width:100px;left:-18px}.jenny-portrait .jenny-flower--heart{width:82px;left:auto;right:-15px}
+}
+@media(max-width:600px){
+ .jenny-site-header{padding:54px 20px 24px}.jenny-site-header .wp-block-site-title{margin-bottom:26px;padding-inline:6px}
+ .jenny-studio-shortcut{top:13px;right:16px;font-size:.75rem!important}
+ .jenny-navigation .wp-block-navigation__responsive-container-open{margin:auto;padding:10px}
+ .jenny-navigation .wp-block-navigation__responsive-container.is-menu-open{padding:38px 28px}
+ .jenny-navigation .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item{font-size:1.4rem}
+ .jenny-hero img{height:390px!important}.jenny-tagline{padding:44px 24px}
+ .jenny-featured{padding:40px 0}.jenny-featured-track{gap:20px;padding-inline:25px;scroll-padding-inline:25px}
+ .jenny-featured-slide{flex-basis:83vw}.jenny-featured-slide img{height:380px!important}
+ .jenny-collections{grid-template-columns:1fr;gap:36px;padding:5px 24px 32px}
+ .jenny-collection-image{aspect-ratio:4/5}.jenny-collection-card figcaption{font-size:1.7rem}
+ .jenny-section-heading{padding:18px 24px 34px}.jenny-gallery-wrap{padding-inline:22px}
+ .jenny-gallery,.jenny-collection-content .jenny-gallery{columns:1}.jenny-art-card{margin-bottom:34px}
+ .jenny-filters{gap:8px;margin-bottom:28px}.jenny-filters button{font-size:.85rem;padding:7px 12px}
+ .jenny-collection-intro{padding:42px 25px;margin-bottom:35px!important}.jenny-collection-intro h1{max-width:88%}
+ .jenny-collection-intro .jenny-flower{width:82px;right:-18px}.jenny-collection-intro .jenny-flower:nth-of-type(2){width:74px;left:-20px}
+ .jenny-collection-content{padding-inline:22px}.jenny-about{padding:60px 25px!important}
+ .jenny-about-columns{gap:58px!important}.jenny-portrait>img{aspect-ratio:4/4.1}.jenny-about-copy p{font-size:1.125rem}
+ .jenny-field-grid{grid-template-columns:1fr;gap:0}.jenny-contact-form{padding:40px 24px 15px}
+ .jenny-content-page{padding:25px 23px 45px}.jenny-blog .wp-block-post-template{grid-template-columns:1fr!important}
+ .jenny-blog>.wp-block-heading{margin-bottom:36px}.jenny-site-footer{padding-top:48px}
+ .jenny-lightbox{max-width:100vw;width:100vw;max-height:100dvh}.jenny-lightbox-inner{height:94dvh;padding:55px 14px 25px}
+ .jenny-lightbox-prev,.jenny-lightbox-next{top:auto;bottom:14px;font-size:1.5rem!important}.jenny-lightbox-caption{padding:22px 42px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
